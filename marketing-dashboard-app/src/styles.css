@@ -1,0 +1,48 @@
+/* KPI */
+.kpi-section { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.kpi-card { background: #fff; padding: 14px; border-radius: 8px; min-width: 140px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.kpi-label { font-size: 12px; color: #6b7280; margin-bottom: 8px; text-transform: uppercase; }
+.kpi-value { font-size: 18px; font-weight: 700; color: #111827; }
+
+/* Filters */
+.filter-section { display:flex; gap:12px; align-items:end; margin-bottom: 16px; background: #fff; padding: 12px; border-radius: 8px; }
+.filter-field { display:flex; flex-direction: column; }
+.filter-label { font-size: 12px; color:#6b7280; margin-bottom:6px; }
+.filter-select { padding:8px 10px; border:1px solid #e5e7eb; border-radius:6px; background:#fff; }
+.filter-actions { margin-left:auto; }
+
+/* Buttons */
+.btn { padding:8px 12px; border-radius:6px; border:1px solid #d1d5db; background:#fff; cursor:pointer; font-size:14px; }
+.btn:disabled { opacity:0.5; cursor:not-allowed; }
+.btn-ghost { background: transparent; border: 1px dashed #d1d5db; }
+
+/* Pagination */
+.pagination-section { display:flex; gap:8px; align-items:center; justify-content:flex-end; margin-top:12px; }
+
+/* Chart */
+.chart-section { background:#fff; padding:12px; border-radius:8px; margin-bottom:16px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+.chart-title { margin:0 0 10px 0; font-size:16px; }
+
+/* Table */
+.table-section { background: transparent; }
+.data-table { width:100%; border-collapse:collapse; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+.data-table thead th { background:#f9fafb; text-transform:uppercase; font-size:12px; padding:10px 12px; text-align:left; position:sticky; top:0; }
+.data-table .th { cursor:pointer; user-select:none; }
+.data-table tbody td { padding:10px 12px; border-bottom:1px solid #f1f5f9; font-size:14px; color:#111827; }
+.region-row { background:#eef2ff; font-weight:700; cursor:pointer; }
+.region-cell { display:flex; align-items:center; gap:8px; }
+.region-toggle { background:transparent; border:none; font-size:14px; cursor:pointer; }
+.region-name { margin-left:4px; }
+.indent-cell { padding-left:36px; }
+.channel-row { background:#fff; }
+.no-data { text-align:center; padding:18px; color:#6b7280; }
+
+/* Sort arrow */
+.sort-arrow { margin-left:6px; font-size:12px; color:#6b7280; }
+
+/* Utility */
+@media (max-width: 768px) {
+  .kpi-section { gap: 8px; }
+  .filter-section { flex-direction: column; align-items: stretch; }
+  .pagination-section { justify-content:center; }
+}
